@@ -17,7 +17,7 @@ defaults:
 jobs:
   build-extension-catalog:
     if: startsWith(github.ref_name, 'libredb-studio-rancher-extension-')
-    uses: rancher/dashboard/.github/workflows/build-extension-catalog.yml@8ded74ce753910cb3c12bbb72a6c02c5ca0ab68c # master 2026-10-27
+    uses: rancher/dashboard/.github/workflows/build-extension-catalog.yml@6484ac9e3d25583a47cb75b934d2127934a6b67c # master 2026-10-27
     permissions:
       actions: write
       contents: read
