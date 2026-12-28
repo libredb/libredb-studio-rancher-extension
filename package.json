@@ -9,23 +9,23 @@
     "@rancher/shell": "3.0.14"
   },
   "devDependencies": {
-    "@rancher/cypress": "1.0.12",
+    "@rancher/cypress": "2.0.1",
     "@types/jest": "30.0.0",
-    "@types/lodash": "4.17.5",
+    "@types/lodash": "4.17.28",
     "@types/webpack-env": "1.18.8",
-    "@vue/test-utils": "2.4.6",
+    "@vue/test-utils": "2.6.0",
     "@vue/vue3-jest": "29.2.6",
-    "babel-jest": "29.7.0",
-    "babel-plugin-transform-require-context": "0.1.1",
-    "cypress": "15.19.0",
+    "babel-jest": "30.5.2",
+    "babel-plugin-transform-require-context": "0.2.0",
+    "cypress": "16.7.0",
     "jest": "30.5.2",
     "jest-environment-jsdom": "30.5.2",
-    "ts-jest": "29.4.12",
-    "vue-tsc": "3.3.13"
+    "ts-jest": "29.4.15",
+    "vue-tsc": "3.4.4"
   },
   "resolutions": {
     "@types/node": "~25.3.0",
-    "@types/lodash": "4.17.5",
+    "@types/lodash": "4.17.28",
     "**/@yarnpkg/core": "4.9.1",
     "**/dompurify": "3.4.17",
     "**/diff2html/diff": "5.2.2",
